@@ -1,0 +1,51 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--nav-bg);
+  backdrop-filter: blur(10px);
+  z-index: 9999; /* 🔥 increase */
+}
+
+.nav-container {
+  position: relative; /* 🔥 IMPORTANT */
+
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT (Logo) */
+.logo {
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+/* 🔥 CENTER MENU (MAIN FIX) */
+.nav-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* RIGHT SIDE */
+.right-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Links */
+.navbar a {
+  color: var(--text-color);
+  text-decoration: none;
+}

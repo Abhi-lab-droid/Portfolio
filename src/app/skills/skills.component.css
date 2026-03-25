@@ -1,0 +1,106 @@
+
+.skills {
+  padding: 100px 10%;
+  text-align: center;
+  transform: translateY(-40px);
+}
+
+/* TITLE (you can also keep global one) */
+.title {
+  font-size: 40px;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #6366f1, #9333ea);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* SLIDER */
+.skills-slider {
+  margin-top: 50px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* gradient fade edges */
+.skills-slider::before,
+.skills-slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 80px;
+  height: 100%;
+  z-index: 2;
+}
+
+.skills-slider::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-color), transparent);
+}
+
+.skills-slider::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-color), transparent);
+}
+
+/* TRACK */
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+
+.skills-slider:hover .track {
+  animation-play-state: paused;
+}
+
+/* CARD */
+.card {
+  min-width: 180px;
+  margin: 0 15px;
+  padding: 25px;
+
+  background: var(--card-bg);
+  border-radius: 12px;
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-color);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+/* ICON */
+.card i {
+  font-size: 30px;
+  color: var(--accent);
+}
+
+/* TEXT */
+.card span {
+  font-size: 14px;
+}
+
+/* HOVER (clean single version) */
+.card:hover {
+  transform: translateY(-8px) scale(1.08);
+  background: linear-gradient(90deg, var(--accent), #9333ea);
+  color: white;
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+}
+
+.card:hover i {
+  color: white;
+}
+
+/* ANIMATION */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

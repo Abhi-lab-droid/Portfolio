@@ -1,1 +1,97 @@
-/* You can add global styles to this file, and also import other style files */
+/* ================= GLOBAL RESET ================= */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s ease;
+}
+
+/* ================= LIGHT THEME ================= */
+:root {
+  --bg-color: #f8fafc;
+  --text-color: #0f172a;
+
+  --nav-bg: rgba(255, 255, 255, 0.7);
+  --card-bg: #ffffff;
+  --footer-bg: #f1f5f9;
+
+  --section-bg: #f1f5f9;
+  --accent: #6366f1;
+}
+
+/* ================= DARK THEME ================= */
+.dark-theme {
+  --bg-color: #020617;
+  --text-color: #e2e8f0;
+
+  --nav-bg: rgba(15, 23, 42, 0.7);
+  --card-bg: rgba(30, 41, 59, 0.6);
+  --footer-bg: #020617;
+
+  --section-bg: #020617;
+  --accent: #9333ea;
+}
+
+/* ================= SECTION SYSTEM (🔥 ROOT FIX) ================= */
+section {
+  padding: 80px 10%;              /* consistent spacing */
+  scroll-margin-top: 70px;         /* navbar offset fix */
+}
+
+/*==================Remove bottom spacing from last section=================*/
+section:last-of-type {
+  padding-bottom: 20px;
+}
+
+section:last-of-type {
+  padding-bottom: 0;
+}
+
+/* ================= COMMON UTILITIES ================= */
+
+/* Titles */
+.title {
+  font-size: 40px;
+  margin-bottom: 40px;
+
+  background: linear-gradient(90deg, #6366f1, #9333ea);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Buttons (optional reuse) */
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Primary Button */
+.primary {
+  background: linear-gradient(90deg, #6366f1, #9333ea);
+  color: white;
+}
+
+/* Secondary Button */
+.secondary {
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+}
+
+/* Hover */
+.btn:hover {
+  transform: scale(1.05);
+}

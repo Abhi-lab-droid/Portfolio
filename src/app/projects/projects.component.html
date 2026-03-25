@@ -1,0 +1,55 @@
+<section id="projects">
+
+    <div class="projects-container-wrapper">
+
+        <!-- ✅ SAME GLOBAL TITLE -->
+        <h2 class="title">Projects</h2>
+
+        <div class="projects-wrapper">
+
+            <!-- LEFT BUTTON -->
+            <button class="nav-btn left" (click)="scrollLeft()">‹</button>
+
+            <!-- SCROLL AREA -->
+            <div class="projects-container" #scrollContainer>
+
+                <!-- CARD 1 -->
+                <div class="card">
+                    <img src="assets/Project.png" alt="project">
+
+                    <div class="overlay">
+                        <h3>Portfolio Website</h3>
+                        <p>Built with Angular</p>
+
+                        <div class="buttons">
+                            <a href="#">Live</a>
+                            <a href="#">Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="card">
+                    <img src="assets/Project.png" alt="project">
+
+                    <div class="overlay">
+                        <h3>Task Manager</h3>
+                        <p>CRUD app</p>
+
+                        <div class="buttons">
+                            <a href="#">Live</a>
+                            <a href="#">Code</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT BUTTON -->
+            <button class="nav-btn right" (click)="scrollRight()">›</button>
+
+        </div>
+
+    </div>
+
+</section>

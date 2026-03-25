@@ -1,0 +1,19 @@
+<section id="contact" class="contact">
+    <h2 class="title">Contact Me</h2>
+
+    <div class="contact-card">
+        <form #contactForm="ngForm" (ngSubmit)="sendEmail(contactForm)">
+
+            <input type="text" name="name" ngModel placeholder="Your Name" required />
+
+            <input type="email" name="email" ngModel placeholder="Your Email" required />
+
+            <textarea name="message" ngModel placeholder="Your Message" required></textarea>
+
+            <button type="submit" [disabled]="isSending">
+                {{ isSending ? 'Sending...' : 'Send Message' }}
+            </button>
+
+        </form>
+    </div>
+</section>
